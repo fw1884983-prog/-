@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>音乐情绪 · 出行氛围推荐</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="cockpit">
+      <header class="cockpit__header">
+        <div class="cockpit__header-left">
+          <div class="brand">M-Drive</div>
+          <div class="subtitle">音乐感知 · 城市探索</div>
+        </div>
+        <div class="cockpit__header-right">
+          <span class="status-dot" id="backend-status-dot"></span>
+          <span id="backend-status-text">后端连接中...</span>
+        </div>
+      </header>
+
+      <main class="cockpit__main">
+        <section class="panel panel--audio">
+          <div class="panel__title">音乐感知</div>
+          <div class="audio-state" id="audio-state">
+            <div class="audio-state__visualizer" id="audio-visualizer">
+              <div class="bar"></div>
+              <div class="bar"></div>
+              <div class="bar"></div>
+              <div class="bar"></div>
+              <div class="bar"></div>
+            </div>
+            <div class="audio-state__text">
+              <div id="recording-label" class="audio-label">
+                音乐感知未开启
+              </div>
+              <div id="emotion-label" class="emotion-label">
+                当前氛围：——
+              </div>
+              <div id="emotion-desc" class="emotion-desc">
+                点击下方按钮，让车机聆听你正在播放的音乐。
+              </div>
+            </div>
+          </div>
+          <div class="panel__controls">
+            <button id="toggle-record-btn" class="btn btn--primary">
+              开始感知音乐
+            </button>
+            <div class="hint">
+              Demo 模式下，每 8 秒采一段声音，推理当前主导情绪。
+            </div>
+          </div>
+          <div class="panel__debug">
+            <label class="debug-label">演示辅助 · 模拟情绪</label>
+            <select id="mock-emotion-select">
+              <option value="">跟随真实音频</option>
+            </select>
+            <button id="trigger-mock-recommend" class="btn btn--ghost">
+              直接基于选中情绪生成推荐
+            </button>
+          </div>
+        </section>
+
+        <section class="panel panel--place">
+          <div class="panel__title">地点推荐</div>
+          <div id="place-card" class="place-card place-card--empty">
+            <div class="place-card__placeholder">
+              <div class="placeholder-title">还没有推荐</div>
+              <div class="placeholder-desc">
+                当音乐情绪稳定后，我会根据氛围为你挑一个适合现在的地方。
+              </div>
+            </div>
+          </div>
+          <div class="place-card__actions">
+            <button id="btn-like" class="btn btn--success" disabled>
+              想去
+            </button>
+            <button id="btn-next" class="btn btn--secondary" disabled>
+              换一个
+            </button>
+            <button id="btn-later" class="btn btn--ghost" disabled>
+              稍后再说
+            </button>
+          </div>
+          <div id="nav-panel" class="nav-panel hidden">
+            <div class="nav-panel__title">已为你规划前往路线</div>
+            <div class="nav-panel__map">
+              <div class="nav-line"></div>
+              <div class="nav-dot nav-dot--from">当前位置</div>
+              <div class="nav-dot nav-dot--to" id="nav-destination">目的地</div>
+            </div>
+            <div class="nav-panel__meta" id="nav-meta"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="cockpit__footer">
+        <div class="footer-left">
+          <span id="city-label">当前城市：上海（Demo 固定）</span>
+        </div>
+        <div class="footer-right" id="footer-log"></div>
+      </footer>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
+

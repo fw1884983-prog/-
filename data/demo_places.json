@@ -1,0 +1,93 @@
+[
+  {
+    "id": "shanghai_riverside_walk",
+    "name": "黄浦江滨江步道 · 夜景散步",
+    "city": "上海",
+    "distance_km": 3.2,
+    "tags": ["步道", "夜景", "江边", "散步"],
+    "emotion_tags": ["relaxed", "melancholy"],
+    "image_url": "https://images.pexels.com/photos/1737957/pexels-photo-1737957.jpeg",
+    "description": "沿着黄浦江安静散步，看城市天际线与江面倒影，适合在音乐中慢慢消化情绪。"
+  },
+  {
+    "id": "shanghai_cozy_cafe",
+    "name": "法租界转角咖啡馆",
+    "city": "上海",
+    "distance_km": 2.1,
+    "tags": ["咖啡馆", "安静", "下午茶"],
+    "emotion_tags": ["relaxed", "melancholy"],
+    "image_url": "https://images.pexels.com/photos/3806439/pexels-photo-3806439.jpeg",
+    "description": "木质桌椅与落地窗，点一杯手冲，在城市角落里听歌发呆。"
+  },
+  {
+    "id": "shanghai_livehouse",
+    "name": "市中心 Livehouse 小场馆",
+    "city": "上海",
+    "distance_km": 4.5,
+    "tags": ["Livehouse", "音乐现场", "夜生活"],
+    "emotion_tags": ["happy", "energetic"],
+    "image_url": "https://images.pexels.com/photos/167636/pexels-photo-167636.jpeg",
+    "description": "灯光与人群的能量，适合在高节奏音乐之后继续延长情绪的高潮。"
+  },
+  {
+    "id": "shanghai_night_market",
+    "name": "创意市集 · 夜市一条街",
+    "city": "上海",
+    "distance_km": 5.0,
+    "tags": ["夜市", "小吃", "市集"],
+    "emotion_tags": ["happy", "energetic"],
+    "image_url": "https://images.pexels.com/photos/1382053/pexels-photo-1382053.jpeg",
+    "description": "从街头小吃到创意摊位，人声与灯光营造出热闹又松弛的氛围。"
+  },
+  {
+    "id": "beijing_bookstore",
+    "name": "胡同里的深夜书店",
+    "city": "北京",
+    "distance_km": 4.0,
+    "tags": ["书店", "安静", "阅读"],
+    "emotion_tags": ["relaxed", "melancholy"],
+    "image_url": "https://images.pexels.com/photos/1290141/pexels-photo-1290141.jpeg",
+    "description": "在老胡同里拐几个弯，藏着一间营业到深夜的书店，适合在文字里慢慢沉淀心情。"
+  },
+  {
+    "id": "beijing_city_view",
+    "name": "城市观景台 · 远眺夜景",
+    "city": "北京",
+    "distance_km": 6.3,
+    "tags": ["观景台", "夜景", "天际线"],
+    "emotion_tags": ["melancholy", "relaxed"],
+    "image_url": "https://images.pexels.com/photos/325185/pexels-photo-325185.jpeg",
+    "description": "从高处俯瞰整座城市的灯火，适合在略丧的歌里看一看不一样的北京。"
+  },
+  {
+    "id": "beijing_park_run",
+    "name": "城市公园夜跑环线",
+    "city": "北京",
+    "distance_km": 2.8,
+    "tags": ["公园", "跑步", "运动"],
+    "emotion_tags": ["happy", "energetic"],
+    "image_url": "https://images.pexels.com/photos/2402761/pexels-photo-2402761.jpeg",
+    "description": "一条被绿植包围的跑步环线，配上节奏感强的歌，把情绪转化成运动的动力。"
+  },
+  {
+    "id": "beijing_escape_room",
+    "name": "沉浸式密室逃脱",
+    "city": "北京",
+    "distance_km": 3.9,
+    "tags": ["密室逃脱", "线下娱乐", "好友聚会"],
+    "emotion_tags": ["energetic"],
+    "image_url": "https://images.pexels.com/photos/3770104/pexels-photo-3770104.jpeg",
+    "description": "剧情向沉浸密室，在紧张音乐与剧情中把白天的压力全部丢在故事里。"
+  },
+  {
+    "id": "shanghai_ktv",
+    "name": "深夜 KTV 包厢",
+    "city": "上海",
+    "distance_km": 3.6,
+    "tags": ["KTV", "唱歌", "好友聚会"],
+    "emotion_tags": ["energetic", "melancholy"],
+    "image_url": "https://images.pexels.com/photos/144429/pexels-photo-144429.jpeg",
+    "description": "想大声唱歌的时候，就约上几个人冲一间 KTV，把情绪交给音量和麦克风。"
+  }
+]
+
